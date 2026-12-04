@@ -1,7 +1,7 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 // TODO 1: Replace 'Your Name' with your own name.
-const String studentName = 'Ali'; // <-- Change this to your actual name
+const String studentName = 'Ali'; // <-- Apna naam yahan likhein
 
 // TODO 2: Finish this function. It must return:
 // 'Good morning' when hour is less than 12,
